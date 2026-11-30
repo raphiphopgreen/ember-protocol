@@ -1,0 +1,10 @@
+{
+  "description": "余烬：撤离协议 · 抖音小游戏版（由 TRAE 改造自同名 HTML5 游戏）",
+  "projectname": "ember-protocol",
+  "appid": "tt0000000000000000",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": false
+  }
+}
